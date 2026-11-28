@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — SerifLens</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --fg: #18181b;
+      --muted: #52525b;
+      --border: #e4e4e7;
+      --card: #f4f4f5;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121212;
+        --fg: #f4f4f5;
+        --muted: #a1a1aa;
+        --border: #27272a;
+        --card: #1e1e22;
+      }
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.65;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+    h1 { font-size: 1.85rem; margin-bottom: 0.25rem; }
+    h2 { font-size: 1.2rem; margin-top: 1.75rem; border-bottom: 1px solid var(--border); padding-bottom: 0.3rem; }
+    .meta { color: var(--muted); font-size: 0.95rem; margin-bottom: 1.5rem; }
+    .notice {
+      background: var(--card);
+      border-left: 4px solid #3b82f6;
+      padding: 12px 16px;
+      border-radius: 6px;
+      margin: 1.25rem 0;
+    }
+    ul { padding-left: 1.25rem; }
+    li { margin-bottom: 0.5rem; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy for SerifLens</h1>
+  <p class="meta">
+    <strong>Effective Date:</strong> November 28, 2026<br />
+    <strong>Developer:</strong> Rynel Jan Carreon<br />
+    <strong>Contact:</strong> <a href="mailto:[YOUR_SUPPORT_EMAIL]">[YOUR_SUPPORT_EMAIL]</a>
+  </p>
+
+  <div class="notice">
+    <strong>Summary:</strong> SerifLens is an offline-first Japanese dialogue reader for Android. It does not require an account, does not contain ads or analytics trackers, and does not upload your camera images or dialogue text to external developer servers.
+  </div>
+
+  <h2>1. Camera, Photos, and On-Device OCR</h2>
+  <ul>
+    <li><strong>Camera Permission (<code>android.permission.CAMERA</code>):</strong> Used solely when you open the in-app scanner to capture a frame so you can crop and recognize Japanese text. Captured frames are processed locally on your device and are never transmitted to developer servers.</li>
+    <li><strong>Image Selection (Android Photo Picker):</strong> When you import an existing screenshot or photo, SerifLens only accesses the specific image you select and processes it locally on your device for optical character recognition (OCR).</li>
+  </ul>
+
+  <h2>2. Offline Dictionary and On-Device Translation</h2>
+  <ul>
+    <li><strong>Local Lexical Database:</strong> Dictionary entries and example sentences are stored locally on your device inside the app's offline SQLite database. All lookups run offline on your device.</li>
+    <li><strong>On-Device Translation (Google ML Kit):</strong> When you choose to reveal a rough English translation, translation is performed locally using Google ML Kit. If you opt to download the offline Japanese-to-English translation model (~30 MB), the model files are downloaded directly from Google's servers to your device.</li>
+  </ul>
+
+  <h2>3. Data Collection, Third-Party SDKs, and Account Deletion</h2>
+  <ul>
+    <li><strong>No Accounts or Personal Data Collection:</strong> SerifLens does not ask for your name, email, or login credentials, and it does not collect, sell, or share personal data.</li>
+    <li><strong>No Ads or Analytics:</strong> SerifLens contains no advertising networks or third-party behavioral tracking SDKs.</li>
+    <li><strong>Local Data Removal:</strong> Because no user account or cloud profile is created, there is no remote account data to delete. Clearing the app's storage or uninstalling SerifLens removes all local app data and downloaded offline models from your device.</li>
+  </ul>
+
+  <h2>4. Open-Source &amp; Lexical Data Attribution</h2>
+  <ul>
+    <li><strong>JMdict / EDRDG:</strong> Dictionary definitions and readings incorporate data from the JMdict lexical database, property of the Electronic Dictionary Research and Development Group (EDRDG), used under the EDRDG licence.</li>
+    <li><strong>Tatoeba:</strong> Example sentences incorporate data from the Tatoeba Project (tatoeba.org), licensed under Creative Commons Attribution 2.0 (CC BY 2.0).</li>
+    <li><strong>Kuromoji (IPADIC) &amp; Google ML Kit:</strong> Morphological tokenization uses Kuromoji with IPADIC; on-device OCR and optional offline translation use Google ML Kit.</li>
+  </ul>
+
+  <h2>5. Changes to This Privacy Policy</h2>
+  <p>If future updates change how SerifLens handles data or permissions, this page will be updated with a revised effective date.</p>
+
+  <h2>6. Contact</h2>
+  <p>For privacy questions or support inquiries regarding SerifLens, contact Rynel Jan Carreon at <a href="mailto:raineru.apps@gmail.com">raineru.apps@gmail.com</a>.</p>
+</body>
+</html>
